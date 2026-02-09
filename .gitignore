@@ -1,0 +1,7 @@
+bin/
+build/
+*.o
+*.csv
+*.bin
+.vscode/
+.clangd
